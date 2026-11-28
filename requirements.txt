@@ -1,0 +1,7 @@
+numpy>=1.24
+rank-bm25>=0.2.2
+sentence-transformers>=2.7   # optional: only needed for --embedder st
+matplotlib>=3.7              # optional: only needed for the alpha-sweep plot
+openai>=1.30                # optional: question generation / DashScope embeddings (Qwen via OpenAI-compatible API)
+pytest>=7.4
+peft

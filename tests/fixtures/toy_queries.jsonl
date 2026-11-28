@@ -1,0 +1,3 @@
+{"qid": "q1", "question": "When is a protective system required in a trench?", "gold_ids": ["p2"]}
+{"qid": "q2", "question": "Which standard must concrete aggregate meet, ASTM C33?", "gold_ids": ["p3"]}
+{"qid": "q3", "question": "How is embankment paid for?", "gold_ids": ["p5"]}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+# Data is never committed unless its license explicitly allows redistribution.
+data/*
+!data/README.md
+models/
